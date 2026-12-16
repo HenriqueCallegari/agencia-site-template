@@ -1,0 +1,112 @@
+{
+  "plano": "profissional",
+  "tema": "clinica",
+  "url": "https://exemplo-sorriso.example",
+  "negocio": {
+    "nome": "Clínica Exemplo Sorriso",
+    "slogan": "Cuidado odontológico perto de você, com horário marcado",
+    "descricao": "Clínica odontológica fictícia usada como exemplo do modelo. Substitua todos os textos pelos dados do cliente.",
+    "tipoSchema": "Dentist",
+    "cidade": "Sorocaba",
+    "uf": "SP",
+    "endereco": "Rua Exemplo, 123 - Centro, Sorocaba - SP",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Sorocaba+SP",
+    "telefone": "(15) 0000-0000",
+    "email": "contato@exemplo-sorriso.example",
+    "whatsapp": "5515900000000",
+    "mensagemWhatsapp": "Olá! Vi o site da Clínica Exemplo Sorriso e gostaria de agendar uma avaliação.",
+    "horarios": [
+      {
+        "dias": "Segunda a sexta",
+        "horas": "8h às 18h"
+      },
+      {
+        "dias": "Sábado",
+        "horas": "8h às 12h"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    }
+  },
+  "hero": {
+    "titulo": "Seu sorriso em boas mãos",
+    "texto": "Avaliação, limpeza, tratamento de canal e clareamento em um só lugar. Agende pelo WhatsApp e escolha o melhor horário.",
+    "botao": "Agendar pelo WhatsApp",
+    "imagem": ""
+  },
+  "servicos": [
+    {
+      "titulo": "Avaliação e limpeza",
+      "texto": "Consulta completa, limpeza e orientação para manter a saúde bucal em dia."
+    },
+    {
+      "titulo": "Clareamento",
+      "texto": "Procedimento supervisionado, com avaliação prévia dos dentes e gengivas."
+    },
+    {
+      "titulo": "Tratamento de canal",
+      "texto": "Atendimento com planejamento, para aliviar a dor e preservar o dente."
+    },
+    {
+      "titulo": "Restaurações",
+      "texto": "Reparo de dentes quebrados ou cariados com materiais escolhidos para cada caso."
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre a clínica",
+    "texto": [
+      "Este texto é um exemplo. Conte aqui a história do negócio, há quanto tempo atende a região e o que o cliente pode esperar no primeiro atendimento.",
+      "Use apenas fatos que o cliente confirmou por escrito. Não invente prêmios, certificados ou números."
+    ],
+    "diferenciais": [
+      "Atendimento com hora marcada",
+      "Orçamento explicado antes do tratamento",
+      "Retorno rápido pelo WhatsApp"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/exemplo-1.svg",
+      "alt": "Sala de atendimento, imagem de exemplo",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-2.svg",
+      "alt": "Recepção, imagem de exemplo",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-3.svg",
+      "alt": "Equipe, imagem de exemplo",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [
+    {
+      "p": "Preciso marcar horário?",
+      "r": "Sim. Pelo WhatsApp você escolhe o dia e a hora e recebe a confirmação."
+    },
+    {
+      "p": "Vocês atendem convênios?",
+      "r": "Resposta de exemplo. Confirme com o cliente antes de publicar."
+    },
+    {
+      "p": "Como funciona o primeiro atendimento?",
+      "r": "Resposta de exemplo. Descreva o que acontece na primeira consulta."
+    }
+  ],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Clínica Exemplo Sorriso",
+    "contato": "contato@exemplo-sorriso.example"
+  },
+  "creditos": "",
+  "demo": false
+}
