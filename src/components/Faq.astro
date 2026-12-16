@@ -1,0 +1,16 @@
+---
+import { site } from '../lib/site';
+---
+{site.faq.length > 0 && (
+  <section id="faq" class="secao">
+    <div class="container">
+      <h2>Perguntas frequentes</h2>
+      {site.faq.map((q) => (
+        <details class="faq">
+          <summary>{q.p}</summary>
+          <p>{q.r}</p>
+        </details>
+      ))}
+    </div>
+  </section>
+)}

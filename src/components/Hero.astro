@@ -1,0 +1,54 @@
+---
+import { site, waLink, telLink, destaqueHero } from '../lib/site';
+const { hero, negocio } = site;
+const servicosComPreco = site.servicos.filter((s) => (s as { preco?: string }).preco).slice(0, 5) as { titulo: string; preco: string }[];
+const destaque = destaqueHero === 'precos' && servicosComPreco.length === 0 ? 'horarios' : destaqueHero;
+---
+<section class="hero">
+  <div class="container hero-grade">
+    <div>
+      <p class="hero-local">{negocio.cidade}, {negocio.uf}</p>
+      <h1>{hero.titulo}</h1>
+      <p class="lead">{hero.texto}</p>
+      <div class="acoes">
+        <a class="botao" href={waLink()} rel="noopener">
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>
+          {hero.botao}
+        </a>
+        {destaque !== 'telefone' && <a class="botao secundario" href="#servicos">Ver serviços</a>}
+      </div>
+    </div>
+
+    {destaque === 'precos' && (
+      <div class="painel precos">
+        <h2>Tabela de preços</h2>
+        <ul>
+          {servicosComPreco.map((s) => (
+            <li><span>{s.titulo}</span><span class="pontilhado" aria-hidden="true"></span><span class="valor">{s.preco}</span></li>
+          ))}
+        </ul>
+        <p>Valores de referência. Confirme pelo WhatsApp ao marcar.</p>
+      </div>
+    )}
+
+    {destaque === 'horarios' && (
+      <div class="painel agenda">
+        <h2>Horário de atendimento</h2>
+        <p class="agenda-sub">{negocio.endereco}</p>
+        <dl>
+          {negocio.horarios.map((h) => (<><dt>{h.dias}</dt><dd>{h.horas}</dd></>))}
+        </dl>
+      </div>
+    )}
+
+    {destaque === 'telefone' && (
+      <div class="painel chamada">
+        <p class="chamada-rotulo">Ligue agora</p>
+        <a class="numero" href={telLink()}>{negocio.telefone}</a>
+        <ul>
+          {negocio.horarios.map((h) => <li>{h.dias}: {h.horas}</li>)}
+        </ul>
+      </div>
+    )}
+  </div>
+</section>

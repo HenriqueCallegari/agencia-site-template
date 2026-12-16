@@ -1,0 +1,18 @@
+---
+import { site } from '../lib/site';
+interface Props { h1?: boolean }
+const { h1 = false } = Astro.props;
+const Titulo = h1 ? 'h1' : 'h2';
+const { sobre } = site;
+---
+<section id="sobre" class="secao">
+  <div class="container">
+    <Titulo>{sobre.titulo}</Titulo>
+    {sobre.texto.map((p) => <p class="lead">{p}</p>)}
+    {sobre.diferenciais.length > 0 && (
+      <ul class="lista-check">
+        {sobre.diferenciais.map((d) => <li>{d}</li>)}
+      </ul>
+    )}
+  </div>
+</section>

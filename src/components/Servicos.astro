@@ -1,0 +1,30 @@
+---
+import { site } from '../lib/site';
+interface Props {
+  titulo?: string;
+  texto?: string;
+  alt?: boolean;
+  limite?: number;
+  h1?: boolean;
+}
+const { titulo = 'Serviços', texto, alt = false, limite, h1 = false } = Astro.props;
+const Titulo = h1 ? 'h1' : 'h2';
+const itens = (limite ? site.servicos.slice(0, limite) : site.servicos) as { titulo: string; texto: string; preco?: string }[];
+---
+<section id="servicos" class={`secao${alt ? ' alt' : ''}`}>
+  <div class="container">
+    <div class="cabeca-secao">
+      <Titulo>{titulo}</Titulo>
+      {texto && <p>{texto}</p>}
+    </div>
+    <ul class="servicos">
+      {itens.map((s) => (
+        <li>
+          <h3>{s.titulo}</h3>
+          <p>{s.texto}</p>
+          {s.preco && <span class="preco">{s.preco}</span>}
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

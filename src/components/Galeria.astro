@@ -1,0 +1,23 @@
+---
+import { site } from '../lib/site';
+interface Props {
+  titulo?: string;
+  limite?: number;
+  h1?: boolean;
+}
+const { titulo = 'O espaço', limite = 6, h1 = false } = Astro.props;
+const Titulo = h1 ? 'h1' : 'h2';
+const fotos = site.galeria.slice(0, limite);
+---
+{fotos.length > 0 && (
+  <section id="galeria" class="secao">
+    <div class="container">
+      <div class="cabeca-secao"><Titulo>{titulo}</Titulo></div>
+      <div class="galeria">
+        {fotos.map((f, i) => (
+          <img src={f.src} alt={f.alt} width={f.largura} height={f.altura} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+        ))}
+      </div>
+    </div>
+  </section>
+)}
