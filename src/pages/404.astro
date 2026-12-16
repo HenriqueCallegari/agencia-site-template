@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import { waLink } from '../lib/site';
+---
+<Base titulo="Página não encontrada" descricao="A página que você procurou não existe." caminho="/404.html">
+  <section class="secao">
+    <div class="container">
+      <h1>Página não encontrada</h1>
+      <p class="lead">O endereço pode ter mudado. Volte ao início ou fale com a gente pelo WhatsApp.</p>
+      <p>
+        <a class="botao" href="/">Voltar ao início</a>
+        <a class="botao secundario" href={waLink()} rel="noopener">Chamar no WhatsApp</a>
+      </p>
+    </div>
+  </section>
+</Base>

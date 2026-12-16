@@ -1,0 +1,91 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Servicos from '../components/Servicos.astro';
+import Galeria from '../components/Galeria.astro';
+import Contato from '../components/Contato.astro';
+import Faq from '../components/Faq.astro';
+import Sobre from '../components/Sobre.astro';
+import { site, ehProfissional, waLink, paginasAtivas } from '../lib/site';
+
+export function getStaticPaths() {
+  // Presença: 1 página. Profissional: até 5 páginas. A página de privacidade só existe quando há formulário.
+  return paginasAtivas().map((pagina) => ({
+    params: { slug: pagina === 'inicio' ? undefined : pagina },
+    props: { pagina },
+  }));
+}
+
+const { pagina } = Astro.props as { pagina: string };
+const caminho = pagina === 'inicio' ? '/' : `/${pagina}/`;
+const n = site.negocio;
+
+const meta: Record<string, { titulo: string; descricao: string }> = {
+  inicio: { titulo: n.nome, descricao: n.descricao },
+  servicos: { titulo: 'Serviços', descricao: `Conheça os serviços de ${n.nome} em ${n.cidade}.` },
+  sobre: { titulo: 'Sobre', descricao: `Saiba mais sobre ${n.nome}, em ${n.cidade}.` },
+  galeria: { titulo: 'Galeria', descricao: `Fotos de ${n.nome}.` },
+  contato: { titulo: 'Contato', descricao: `Endereço, horários e WhatsApp de ${n.nome}.` },
+  privacidade: { titulo: 'Política de privacidade', descricao: `Como ${n.nome} trata os dados enviados pelo site.` },
+};
+---
+<Base titulo={meta[pagina].titulo} descricao={meta[pagina].descricao} caminho={caminho}>
+  {pagina === 'inicio' && !ehProfissional && (
+    <>
+      <Hero />
+      <Servicos />
+      <Galeria limite={6} />
+      <Contato />
+    </>
+  )}
+
+  {pagina === 'inicio' && ehProfissional && (
+    <>
+      <Hero />
+      <Servicos titulo="Principais serviços" limite={3} />
+      <section class="secao">
+        <div class="container">
+          <h2>Por que nos escolher</h2>
+          <ul class="lista-check">
+            {site.sobre.diferenciais.map((d) => <li>{d}</li>)}
+          </ul>
+          <p>
+            <a class="botao" href={waLink()} rel="noopener">{site.hero.botao}</a>
+            <a class="botao secundario" href="/servicos/">Ver todos os serviços</a>
+          </p>
+        </div>
+      </section>
+      <Contato />
+    </>
+  )}
+
+  {pagina === 'servicos' && (
+    <>
+      <Servicos titulo="Nossos serviços" h1 />
+      <Faq />
+    </>
+  )}
+
+  {pagina === 'sobre' && <Sobre h1 />}
+  {pagina === 'galeria' && <Galeria titulo="Galeria de fotos" limite={12} h1 />}
+  {pagina === 'contato' && <Contato comFormulario h1 />}
+
+  {pagina === 'privacidade' && (
+    <section class="secao">
+      <div class="container">
+        <h1>Política de privacidade</h1>
+        <p>
+          Este site coleta apenas os dados que você envia pelo formulário de contato (nome, telefone ou e-mail e a
+          mensagem). Usamos esses dados somente para responder ao seu contato e não os compartilhamos para
+          propaganda.
+        </p>
+        <p>Controlador dos dados: {site.privacidade.responsavel}.</p>
+        <p>
+          Para pedir acesso, correção ou exclusão dos seus dados, escreva para
+          <a href={`mailto:${site.privacidade.contato}`}> {site.privacidade.contato}</a>.
+        </p>
+        <p class="pequeno">Modelo a ser revisado por quem entende de LGPD antes de ir ao ar. Este site não usa cookies de publicidade.</p>
+      </div>
+    </section>
+  )}
+</Base>
