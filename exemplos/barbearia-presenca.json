@@ -1,0 +1,105 @@
+{
+  "plano": "presenca",
+  "tema": "barbearia",
+  "demo": true,
+  "url": "https://demo-barbearia.onrender.com",
+  "negocio": {
+    "nome": "Barbearia Navalha",
+    "slogan": "Corte e barba com hora marcada",
+    "descricao": "Barbearia fictícia usada como demonstração. Corte, barba e sobrancelha com horário marcado pelo WhatsApp.",
+    "tipoSchema": "BarberShop",
+    "cidade": "Sua cidade",
+    "uf": "SP",
+    "endereco": "Rua Exemplo, 100 - Centro",
+    "mapaUrl": "https://www.google.com/maps",
+    "telefone": "(00) 0000-0000",
+    "email": "contato@exemplo-barbearia.example",
+    "whatsapp": "5515900000003",
+    "mensagemWhatsapp": "Olá! Vi o site e quero marcar um horário.",
+    "horarios": [
+      {
+        "dias": "Terça a sexta",
+        "horas": "9h às 20h"
+      },
+      {
+        "dias": "Sábado",
+        "horas": "8h às 17h"
+      },
+      {
+        "dias": "Domingo e segunda",
+        "horas": "Fechado"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    }
+  },
+  "hero": {
+    "titulo": "Corte em dia, sem esperar na fila",
+    "texto": "Corte, barba e acabamento sem fila. Escolha o horário pelo WhatsApp e chegue só na hora.",
+    "botao": "Marcar pelo WhatsApp",
+    "imagem": ""
+  },
+  "servicos": [
+    {
+      "titulo": "Corte",
+      "texto": "Máquina e tesoura, lavagem e finalização com pomada.",
+      "preco": "R$ 45"
+    },
+    {
+      "titulo": "Barba",
+      "texto": "Toalha quente, navalha e hidratação.",
+      "preco": "R$ 35"
+    },
+    {
+      "titulo": "Corte e barba",
+      "texto": "O combo completo, em cerca de uma hora.",
+      "preco": "R$ 70"
+    },
+    {
+      "titulo": "Pezinho e sobrancelha",
+      "texto": "Acabamento entre um corte e outro.",
+      "preco": "R$ 20"
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre",
+    "texto": [
+      "Texto de exemplo."
+    ],
+    "diferenciais": [
+      "Hora marcada",
+      "Preço na tabela"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/demo/barbearia-1.svg",
+      "alt": "Espaço de atendimento (imagem ilustrativa)",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/demo/barbearia-2.svg",
+      "alt": "Espaço de atendimento (imagem ilustrativa)",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/demo/barbearia-3.svg",
+      "alt": "Espaço de atendimento (imagem ilustrativa)",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Barbearia Navalha (demo)",
+    "contato": "contato@exemplo-barbearia.example"
+  },
+  "creditos": "Site de demonstração."
+}

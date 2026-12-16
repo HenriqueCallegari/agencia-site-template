@@ -1,0 +1,91 @@
+{
+  "plano": "presenca",
+  "tema": "urgencia",
+  "url": "https://demo-urgencia.onrender.com",
+  "negocio": {
+    "nome": "Chaveiro 24h",
+    "slogan": "Atendimento de urgência em Sorocaba",
+    "descricao": "Chaveiro fictício usado como exemplo do modelo de serviço de urgência. Substitua todos os dados pelos do cliente.",
+    "tipoSchema": "Locksmith",
+    "cidade": "Sorocaba",
+    "uf": "SP",
+    "endereco": "Avenida Exemplo, 456 - Jardim Exemplo, Sorocaba - SP",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Sorocaba+SP",
+    "telefone": "(15) 0000-0001",
+    "email": "contato@exemplo-chaveiro.example",
+    "whatsapp": "5515900000001",
+    "mensagemWhatsapp": "Olá! Preciso de um chaveiro. Vi o site e queria um orçamento.",
+    "horarios": [
+      {
+        "dias": "Todos os dias",
+        "horas": "Plantão 24 horas"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    }
+  },
+  "hero": {
+    "titulo": "Trancado para fora? A gente chega rápido",
+    "texto": "Abertura de portas, troca de fechaduras e cópia de chaves. Mande uma mensagem com o endereço e receba o orçamento antes de o profissional sair.",
+    "botao": "Pedir atendimento no WhatsApp",
+    "imagem": ""
+  },
+  "servicos": [
+    {
+      "titulo": "Abertura de portas",
+      "texto": "Residências, comércios e veículos, sem danificar a fechadura sempre que possível.",
+      "preco": "a partir de R$ 90"
+    },
+    {
+      "titulo": "Troca de fechaduras",
+      "texto": "Fechaduras novas e reforço de segurança, com o valor combinado antes do serviço.",
+      "preco": "a partir de R$ 120"
+    },
+    {
+      "titulo": "Cópia de chaves",
+      "texto": "Chaves simples e tetra, feitas na hora.",
+      "preco": "a partir de R$ 15"
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre",
+    "texto": [
+      "Texto de exemplo."
+    ],
+    "diferenciais": [
+      "Orçamento antes do atendimento"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/demo/urgencia-1.svg",
+      "alt": "Espaço de atendimento (imagem ilustrativa)",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/demo/urgencia-2.svg",
+      "alt": "Espaço de atendimento (imagem ilustrativa)",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/demo/urgencia-3.svg",
+      "alt": "Espaço de atendimento (imagem ilustrativa)",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Chaveiro Exemplo 24h",
+    "contato": "contato@exemplo-chaveiro.example"
+  },
+  "creditos": "Site de demonstração.",
+  "demo": true
+}

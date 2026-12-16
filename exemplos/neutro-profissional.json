@@ -1,0 +1,103 @@
+{
+  "plano": "profissional",
+  "tema": "neutro",
+  "url": "https://exemplo-oficina.example",
+  "negocio": {
+    "nome": "Oficina (demo)",
+    "slogan": "Manutenção de veículos com orçamento claro",
+    "descricao": "Oficina fictícia usada como exemplo do modelo neutro. Substitua todos os dados pelos do cliente.",
+    "tipoSchema": "AutoRepair",
+    "cidade": "Sorocaba",
+    "uf": "SP",
+    "endereco": "Rua Exemplo, 789 - Vila Exemplo, Sorocaba - SP",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Sorocaba+SP",
+    "telefone": "(15) 0000-0002",
+    "email": "contato@exemplo-oficina.example",
+    "whatsapp": "5515900000002",
+    "mensagemWhatsapp": "Olá! Vi o site da Oficina Exemplo e queria um orçamento.",
+    "horarios": [
+      {
+        "dias": "Segunda a sexta",
+        "horas": "8h às 18h"
+      },
+      {
+        "dias": "Sábado",
+        "horas": "8h às 13h"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    }
+  },
+  "hero": {
+    "titulo": "Seu carro em boas mãos",
+    "texto": "Revisão, freios, suspensão e diagnóstico. Peça o orçamento pelo WhatsApp e acompanhe o serviço.",
+    "botao": "Pedir orçamento",
+    "imagem": ""
+  },
+  "servicos": [
+    {
+      "titulo": "Revisão completa",
+      "texto": "Troca de óleo, filtros e verificação dos itens de segurança."
+    },
+    {
+      "titulo": "Freios e suspensão",
+      "texto": "Diagnóstico e reparo, com a peça antiga mostrada ao cliente."
+    },
+    {
+      "titulo": "Diagnóstico eletrônico",
+      "texto": "Leitura de falhas e explicação do resultado em linguagem simples."
+    },
+    {
+      "titulo": "Alinhamento e balanceamento",
+      "texto": "Para o carro andar reto e os pneus durarem mais."
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre a oficina",
+    "texto": [
+      "Texto de exemplo. Conte desde quando a oficina atende e quais marcas e serviços são a especialidade."
+    ],
+    "diferenciais": [
+      "Orçamento antes de começar",
+      "Peça antiga devolvida ao cliente",
+      "Aviso pelo WhatsApp quando o carro estiver pronto"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/exemplo-1.svg",
+      "alt": "Imagem de exemplo",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-2.svg",
+      "alt": "Imagem de exemplo",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-3.svg",
+      "alt": "Imagem de exemplo",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [
+    {
+      "p": "Vocês dão orçamento antes?",
+      "r": "Sim. O serviço só começa depois da sua aprovação."
+    }
+  ],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Oficina Exemplo",
+    "contato": "contato@exemplo-oficina.example"
+  },
+  "creditos": "Site de demonstração.",
+  "demo": true
+}
