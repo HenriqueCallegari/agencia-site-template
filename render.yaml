@@ -1,0 +1,18 @@
+# Blueprint do Render: 3 sites de demonstração estáticos a partir deste mesmo repositório.
+# Cada serviço copia um exemplo para src/data/site.json antes do build.
+services:
+  - type: web
+    name: demo-barbearia
+    runtime: static
+    buildCommand: npm ci && npm run usar -- barbearia-presenca && npm run build
+    staticPublishPath: ./dist
+  - type: web
+    name: demo-clinica
+    runtime: static
+    buildCommand: npm ci && npm run usar -- clinica-profissional && npm run build
+    staticPublishPath: ./dist
+  - type: web
+    name: demo-urgencia
+    runtime: static
+    buildCommand: npm ci && npm run usar -- urgencia-presenca && npm run build
+    staticPublishPath: ./dist

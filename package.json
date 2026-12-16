@@ -1,0 +1,20 @@
+{
+  "name": "site-template",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "verificar": "node scripts/verificar.mjs",
+    "usar": "node scripts/usar-exemplo.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource/archivo-narrow": "^5.3.1",
+    "@fontsource/big-shoulders-display": "^5.3.1",
+    "astro": "^5.0.0"
+  }
+}
