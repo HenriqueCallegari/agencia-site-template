@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Casa Tição | Cozinha de fogo</title>
+<meta name="description" content="Demonstração de site premium para restaurante, criada por Henrique Callegari.">
+<link rel="preload" href="../assets/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bricolage";src:url("../assets/bricolage.woff2") format("woff2");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+:root{
+  --carvao:#131c17; --carvao-2:#1b2620; --brasa:#ff7a2f; --brasa-clara:#ffc56b;
+  --creme:#f2e8d8; --creme-2:#e6d9c3; --salvia:#9db093; --tinta:#0f1511; --cinza:#a8aea6;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Bricolage",system-ui,sans-serif;background:var(--creme);color:var(--tinta);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brasa);outline-offset:3px}
+.aviso{background:var(--tinta);color:var(--cinza);font-size:13px;text-align:center;padding:7px 16px}
+.wrap{width:min(100% - 40px,var(--max));margin-inline:auto}
+
+/* topo */
+.topo{position:absolute;inset:auto 0 auto 0;z-index:3;color:var(--creme)}
+.topo .wrap{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.marca{font-weight:800;font-stretch:80%;font-size:22px;letter-spacing:.01em;text-decoration:none}
+.marca span{color:var(--brasa)}
+.topo nav{display:flex;gap:26px;font-size:15px}
+.topo nav a{text-decoration:none;opacity:.85}
+.topo nav a:hover{opacity:1}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,880px);background:radial-gradient(90% 55% at 50% 118%,#c2410c 0%,#6b2410 22%,#2a1a12 48%,var(--carvao) 75%);color:var(--creme);overflow:hidden;display:flex;align-items:flex-end}
+#fogo{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero .wrap{position:relative;z-index:2;padding:140px 0 72px;display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:end}
+.hero h1{font-weight:800;font-stretch:78%;font-size:clamp(56px,9.4vw,132px);line-height:.9;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--brasa-clara)}
+.hero p.sub{margin-top:24px;max-width:36ch;font-size:20px;color:var(--creme-2)}
+.acoes{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px}
+.botao{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:650;font-size:17px;text-decoration:none;transition:transform .15s ease,background .15s ease}
+.botao:hover{transform:translateY(-2px)}
+.botao.fogo{background:var(--brasa);color:var(--tinta)}
+.botao.fogo:hover{background:var(--brasa-clara)}
+.botao.linha{border:1.5px solid rgba(242,232,216,.45);color:var(--creme)}
+.hoje{background:rgba(15,21,17,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,197,107,.22);border-radius:22px;padding:26px 26px 24px}
+.hoje small{font-size:14px;color:var(--brasa-clara)}
+.hoje h2{font-weight:700;font-stretch:85%;font-size:28px;line-height:1.1;margin:8px 0 10px}
+.hoje p{font-size:16px;color:var(--creme-2)}
+.hoje .preco{display:block;margin-top:16px;font-size:30px;font-weight:800;font-stretch:80%;color:var(--creme)}
+
+/* cardápio */
+section{padding:110px 0}
+.titulo{font-weight:800;font-stretch:80%;font-size:clamp(40px,5.6vw,72px);line-height:.95;letter-spacing:-.015em}
+.lead{margin-top:18px;max-width:52ch;color:#3a443d}
+.cardapio{background:var(--creme)}
+.cardapio .cab{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.grupos{margin-top:64px;display:grid;grid-template-columns:repeat(2,1fr);gap:56px 72px}
+.grupo h3{font-weight:700;font-size:15px;color:#7b4a2c;border-bottom:2px solid var(--tinta);padding-bottom:10px;margin-bottom:6px}
+.prato{display:grid;grid-template-columns:1fr auto;gap:4px 20px;padding:16px 0;border-bottom:1px solid #d5c7b0}
+.prato b{font-weight:650;font-size:20px}
+.prato .v{font-weight:700;font-variant-numeric:tabular-nums;font-size:19px}
+.prato p{grid-column:1/-1;font-size:16px;color:#4f5850;max-width:48ch}
+
+/* fogo */
+.metodo{background:var(--carvao);color:var(--creme)}
+.metodo .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:72px;align-items:start}
+.metodo .lead{color:var(--creme-2)}
+.passos{display:grid;gap:34px}
+.passos div{padding-left:26px;border-left:2px solid var(--brasa)}
+.passos h3{font-weight:700;font-size:22px;font-stretch:88%}
+.passos p{margin-top:6px;color:var(--cinza)}
+.quadro{margin-top:44px;display:flex;gap:40px;flex-wrap:wrap}
+.quadro strong{display:block;font-size:54px;font-weight:800;font-stretch:78%;color:var(--brasa-clara);line-height:1}
+.quadro span{font-size:15px;color:var(--cinza)}
+
+/* visita */
+.visita .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.horas{margin-top:30px;border-top:2px solid var(--tinta)}
+.horas div{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid #d5c7b0;font-variant-numeric:tabular-nums}
+.horas .fechado{color:#8a8f87}
+.mapa{border-radius:26px;min-height:380px;background:
+  linear-gradient(0deg,rgba(19,28,23,.08),rgba(19,28,23,.08)),
+  repeating-linear-gradient(90deg,transparent 0 58px,#d8cbb4 58px 60px),
+  repeating-linear-gradient(0deg,transparent 0 58px,#d8cbb4 58px 60px),var(--creme-2);
+  position:relative;display:flex;align-items:flex-end;padding:26px;overflow:hidden}
+.mapa::after{content:"";position:absolute;left:52%;top:40%;width:22px;height:22px;border-radius:50%;background:var(--brasa);box-shadow:0 0 0 10px rgba(255,122,47,.25),0 0 0 22px rgba(255,122,47,.12)}
+.mapa .end{position:relative;z-index:1;background:var(--creme);border-radius:16px;padding:16px 20px;font-size:16px;box-shadow:0 10px 30px rgba(15,21,17,.12)}
+
+/* reserva */
+.reserva{background:var(--brasa);color:var(--tinta);padding:90px 0}
+.reserva .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.reserva .titulo{max-width:14ch}
+.reserva .botao{background:var(--tinta);color:var(--creme)}
+footer{background:var(--tinta);color:var(--cinza);font-size:14px;padding:34px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.whats{position:fixed;right:18px;bottom:18px;z-index:9;background:#1f9d55;color:#fff;border-radius:999px;padding:14px 20px;font-weight:650;font-size:15px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+
+@media (max-width:900px){
+  .hero .wrap,.metodo .wrap,.visita .wrap{grid-template-columns:1fr;gap:40px}
+  .grupos{grid-template-columns:1fr;gap:48px}
+  .topo nav{display:none}
+  section{padding:80px 0}
+  .hero .wrap{padding:120px 0 48px}
+}
+@media (prefers-reduced-motion:reduce){.botao{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="aviso">Demonstração de site premium criada por Henrique Callegari. Restaurante fictício.</div>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#">Casa Ti<span>ç</span>ão</a>
+    <nav aria-label="Seções">
+      <a href="#cardapio">Cardápio</a><a href="#fogo-de-chao">Nosso fogo</a><a href="#visita">Visite</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-label="Apresentação">
+  <canvas id="fogo" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <h1>Tudo que sai daqui passou pelo fogo.</h1>
+      <p class="sub">Cozinha de lenha e brasa, com carnes maturadas, legumes da feira e pão assado na hora.</p>
+      <div class="acoes">
+        <a class="botao fogo" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20na%20Casa%20Ti%C3%A7%C3%A3o." target="_blank" rel="noopener">Reservar mesa</a>
+        <a class="botao linha" href="#cardapio">Ver cardápio</a>
+      </div>
+    </div>
+    <aside class="hoje" aria-label="Prato do dia">
+      <small>Hoje no fogo</small>
+      <h2>Costela de 12 horas</h2>
+      <p>Assada lentamente na lenha de eucalipto, com farofa de manteiga e vinagrete de pimenta.</p>
+      <span class="preco">R$ 89</span>
+    </aside>
+  </div>
+</section>
+
+<section class="cardapio" id="cardapio">
+  <div class="wrap">
+    <div class="cab">
+      <h2 class="titulo">Cardápio da casa</h2>
+      <p class="lead">Muda com a estação. Os preços são por pessoa, salvo quando indicado.</p>
+    </div>
+    <div class="grupos">
+      <div class="grupo">
+        <h3>Para começar</h3>
+        <div class="prato"><b>Pão de fermentação natural</b><span class="v">R$ 24</span><p>Assado no forno a lenha, com manteiga de ervas defumada.</p></div>
+        <div class="prato"><b>Abóbora na brasa</b><span class="v">R$ 32</span><p>Coalhada seca, mel de engenho e castanha tostada.</p></div>
+        <div class="prato"><b>Linguiça artesanal</b><span class="v">R$ 36</span><p>Feita na casa, servida com mostarda e picles da semana.</p></div>
+      </div>
+      <div class="grupo">
+        <h3>Do fogo</h3>
+        <div class="prato"><b>Ancho maturado 300 g</b><span class="v">R$ 112</span><p>Selado na grelha alta, com sal grosso e chimichurri.</p></div>
+        <div class="prato"><b>Peixe do dia na folha</b><span class="v">R$ 96</span><p>Assado na folha de bananeira, arroz de coco e limão.</p></div>
+        <div class="prato"><b>Cogumelos na chapa</b><span class="v">R$ 68</span><p>Purê de mandioquinha e manteiga queimada.</p></div>
+      </div>
+      <div class="grupo">
+        <h3>Acompanhamentos</h3>
+        <div class="prato"><b>Batata rústica</b><span class="v">R$ 26</span><p>Cozida e terminada na brasa com alecrim.</p></div>
+        <div class="prato"><b>Farofa de manteiga</b><span class="v">R$ 18</span><p>Com bacon da casa e cebola tostada.</p></div>
+      </div>
+      <div class="grupo">
+        <h3>Para fechar</h3>
+        <div class="prato"><b>Banana na brasa</b><span class="v">R$ 29</span><p>Doce de leite, sorvete de creme e canela.</p></div>
+        <div class="prato"><b>Pudim de tacho</b><span class="v">R$ 24</span><p>Receita da avó, calda de caramelo escuro.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="metodo" id="fogo-de-chao">
+  <div class="wrap">
+    <div>
+      <h2 class="titulo">Sem gás, sem pressa.</h2>
+      <p class="lead">A cozinha funciona em volta de um único fogo, aceso às seis da manhã e apagado depois do último prato.</p>
+      <div class="quadro">
+        <div><strong>12 h</strong><span>de costela na lenha</span></div>
+        <div><strong>21 dias</strong><span>de maturação das carnes</span></div>
+      </div>
+    </div>
+    <div class="passos">
+      <div><h3>Lenha certificada</h3><p>Eucalipto de reflorestamento, que queima limpo e dá aroma sem amargar.</p></div>
+      <div><h3>Fornecedores da região</h3><p>Hortaliças e queijos de produtores a menos de 80 km da casa.</p></div>
+      <div><h3>Pão todo dia</h3><p>A massa descansa a noite toda e vai ao forno quando a brasa está no ponto.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="visita" id="visita">
+  <div class="wrap">
+    <div>
+      <h2 class="titulo">Venha sentar perto do fogo.</h2>
+      <div class="horas" role="table" aria-label="Horários">
+        <div role="row"><span>Terça a quinta</span><span>18h às 23h</span></div>
+        <div role="row"><span>Sexta e sábado</span><span>12h às 15h · 18h à 0h</span></div>
+        <div role="row"><span>Domingo</span><span>12h às 17h</span></div>
+        <div role="row" class="fechado"><span>Segunda</span><span>Fechado</span></div>
+      </div>
+    </div>
+    <div class="mapa" aria-label="Mapa ilustrativo">
+      <p class="end"><b>Rua das Brasas, 120</b><br>Centro · estacionamento na porta</p>
+    </div>
+  </div>
+</section>
+
+<section class="reserva" aria-label="Reservas">
+  <div class="wrap">
+    <h2 class="titulo">Mesa para hoje? Fale com a gente.</h2>
+    <a class="botao" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20na%20Casa%20Ti%C3%A7%C3%A3o." target="_blank" rel="noopener">Reservar pelo WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Casa Tição · cozinha de fogo</span><span>Site de demonstração · Henrique Callegari</span></div></footer>
+<a class="whats" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20na%20Casa%20Ti%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp</a>
+
+<script type="importmap">{"imports":{"three":"../assets/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const canvas = document.getElementById('fogo');
+const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' }); }
+catch (e) { canvas.remove(); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 100);
+camera.position.set(0, 0, 10);
+
+const pequeno = innerWidth < 700;
+const N = pequeno ? 550 : 1400;
+const pos = new Float32Array(N * 3), sem = new Float32Array(N * 4);
+for (let i = 0; i < N; i++) {
+  pos[i*3] = (Math.random() - .5) * (Math.random() < .7 ? 14 : 24);
+  pos[i*3+1] = -6.2 + Math.random() * 1.5;
+  pos[i*3+2] = (Math.random() - .5) * 8;
+  sem[i*4] = Math.random();               // fase da vida
+  sem[i*4+1] = .35 + Math.random() * .9;  // velocidade
+  sem[i*4+2] = Math.random() * 6.28;      // fase do balanço
+  sem[i*4+3] = .5 + Math.random() * 1.4;  // tamanho
+}
+const geo = new THREE.BufferGeometry();
+geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+geo.setAttribute('seed', new THREE.BufferAttribute(sem, 4));
+const mat = new THREE.ShaderMaterial({
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  uniforms: { uT: { value: 0 }, uVento: { value: new THREE.Vector2() }, uPx: { value: renderer.getPixelRatio() } },
+  vertexShader: `
+    attribute vec4 seed; uniform float uT; uniform vec2 uVento; uniform float uPx;
+    varying float vVida;
+    void main(){
+      float vida = fract(seed.x + uT * 0.06 * seed.y);
+      vVida = vida;
+      vec3 p = position;
+      p.y += vida * 15.0;
+      p.x += sin(uT * 0.9 + seed.z + vida * 6.0) * (0.35 + vida) + uVento.x * vida * 3.0;
+      p.z += cos(uT * 0.7 + seed.z) * 0.4;
+      vec4 mv = modelViewMatrix * vec4(p, 1.0);
+      gl_Position = projectionMatrix * mv;
+      float tam = seed.w * (1.0 - vida * 0.6) * 95.0;
+      gl_PointSize = tam * uPx / -mv.z;
+    }`,
+  fragmentShader: `
+    varying float vVida;
+    void main(){
+      vec2 c = gl_PointCoord - 0.5; float d = length(c);
+      float nucleo = smoothstep(0.12, 0.0, d);
+      float halo = smoothstep(0.5, 0.0, d);
+      float brilho = nucleo + pow(halo, 3.0) * 0.55;
+      vec3 quente = vec3(1.0, 0.86, 0.48), meio = vec3(1.0, 0.48, 0.18), frio = vec3(0.55, 0.12, 0.05);
+      vec3 cor = mix(quente, meio, smoothstep(0.0, 0.35, vVida));
+      cor = mix(cor, frio, smoothstep(0.45, 1.0, vVida));
+      float a = brilho * (1.0 - smoothstep(0.6, 1.0, vVida)) * smoothstep(0.0, 0.05, vVida);
+      gl_FragColor = vec4(cor * a * 1.6, a);
+    }`
+});
+scene.add(new THREE.Points(geo, mat));
+
+// leito de brasa: plano com ruído animado
+const brasaMat = new THREE.ShaderMaterial({
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+  uniforms: { uT: { value: 0 } },
+  vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }`,
+  fragmentShader: `
+    uniform float uT; varying vec2 vUv;
+    float h(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7))) * 43758.5453); }
+    float n(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.0-2.0*f);
+      return mix(mix(h(i),h(i+vec2(1,0)),f.x), mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x), f.y); }
+    float fbm(vec2 p){ float v=0.0, a=0.5; for(int i=0;i<5;i++){ v+=a*n(p); p*=2.03; a*=0.5; } return v; }
+    void main(){
+      vec2 p = vec2(vUv.x * 6.0, vUv.y * 2.2 - uT * 0.55);
+      float f = fbm(p + fbm(p * 1.7 + uT * 0.15));
+      float altura = 1.0 - vUv.y;
+      float chama = smoothstep(0.25, 1.0, f * altura * 1.9);
+      float borda = smoothstep(0.0, 0.25, vUv.x) * smoothstep(1.0, 0.75, vUv.x);
+      chama *= borda;
+      vec3 cor = mix(vec3(0.35,0.04,0.01), vec3(1.0,0.38,0.08), smoothstep(0.1,0.55,chama));
+      cor = mix(cor, vec3(1.0,0.82,0.45), smoothstep(0.55,0.95,chama));
+      gl_FragColor = vec4(cor * chama, chama);
+    }`
+});
+const brasa = new THREE.Mesh(new THREE.PlaneGeometry(34, 7), brasaMat);
+brasa.position.set(0, -3.9, -1);
+scene.add(brasa);
+
+function ajusta(){
+  const r = canvas.getBoundingClientRect();
+  renderer.setSize(r.width, r.height, false);
+  camera.aspect = r.width / r.height; camera.updateProjectionMatrix();
+}
+addEventListener('resize', ajusta); ajusta();
+
+const alvo = new THREE.Vector2();
+addEventListener('pointermove', e => { alvo.x = (e.clientX / innerWidth - .5) * .8; });
+
+let visivel = true;
+new IntersectionObserver(([e]) => { visivel = e.isIntersecting; }).observe(canvas);
+const relogio = new THREE.Clock();
+function quadro(){
+  mat.uniforms.uVento.value.lerp(alvo, .03);
+  mat.uniforms.uT.value = relogio.getElapsedTime(); brasaMat.uniforms.uT.value = mat.uniforms.uT.value;
+  renderer.render(scene, camera);
+}
+if (reduz) { mat.uniforms.uT.value = 40; brasaMat.uniforms.uT.value = 40; renderer.render(scene, camera); }
+else renderer.setAnimationLoop(() => { if (visivel) quadro(); });
+</script>
+</body>
+</html>
