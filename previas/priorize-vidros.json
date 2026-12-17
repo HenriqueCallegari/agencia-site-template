@@ -1,0 +1,94 @@
+{
+  "plano": "presenca",
+  "tema": "neutro",
+  "demo": true,
+  "demoTexto": "Prévia criada por Henrique Callegari para Priorize Vidros e Esquadrias. Ainda não é o site oficial da empresa.",
+  "url": "https://agencia-previas.onrender.com/priorize-vidros/",
+  "negocio": {
+    "nome": "Priorize Vidros e Esquadrias",
+    "slogan": "Vidraçaria em Sorocaba",
+    "descricao": "Priorize Vidros e Esquadrias: vidraçaria em Sorocaba. Peça seu orçamento pelo WhatsApp.",
+    "tipoSchema": "HomeAndConstructionBusiness",
+    "cidade": "Sorocaba",
+    "uf": "SP",
+    "endereco": "R. Prof. Rui Teles Miranda, 404 - Retiro São João, Sorocaba - SP",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Priorize%20Vidros%20e%20Esquadrias%20Sorocaba",
+    "telefone": "(15) 98134-5922",
+    "email": "",
+    "whatsapp": "5515981345922",
+    "mensagemWhatsapp": "Olá! Vi o site e queria um orçamento.",
+    "horarios": [
+      {
+        "dias": "Atendimento",
+        "horas": "Consulte pelo WhatsApp"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    }
+  },
+  "hero": {
+    "titulo": "Orçamento rápido, serviço sob medida",
+    "texto": "Mande pelo WhatsApp as medidas ou uma foto do que você precisa e receba o orçamento da Priorize Vidros e Esquadrias.",
+    "botao": "Pedir orçamento no WhatsApp",
+    "imagem": "",
+    "destaque": "telefone"
+  },
+  "servicos": [
+    {
+      "titulo": "Box para banheiro",
+      "texto": "Box de vidro temperado sob medida, com instalação."
+    },
+    {
+      "titulo": "Janelas e portas de vidro",
+      "texto": "Vidro temperado e esquadrias para casas e comércios."
+    },
+    {
+      "titulo": "Espelhos",
+      "texto": "Espelhos sob medida para banheiro, sala e academia."
+    },
+    {
+      "titulo": "Manutenção e troca de vidros",
+      "texto": "Troca de vidro quebrado e ajuste de portas e janelas."
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre",
+    "texto": [
+      "Prévia."
+    ],
+    "diferenciais": [
+      "Orçamento sem compromisso"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/exemplo-1.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-2.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-3.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Priorize Vidros e Esquadrias",
+    "contato": ""
+  },
+  "creditos": "Prévia de site."
+}

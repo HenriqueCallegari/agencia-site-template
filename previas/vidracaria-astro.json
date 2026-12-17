@@ -1,0 +1,94 @@
+{
+  "plano": "presenca",
+  "tema": "neutro",
+  "demo": true,
+  "demoTexto": "Prévia criada por Henrique Callegari para Vidraçaria Astro. Ainda não é o site oficial da empresa.",
+  "url": "https://agencia-previas.onrender.com/vidracaria-astro/",
+  "negocio": {
+    "nome": "Vidraçaria Astro",
+    "slogan": "Vidraçaria em Sorocaba",
+    "descricao": "Vidraçaria Astro: vidraçaria em Sorocaba. Peça seu orçamento pelo WhatsApp.",
+    "tipoSchema": "HomeAndConstructionBusiness",
+    "cidade": "Sorocaba",
+    "uf": "SP",
+    "endereco": "R. Luiz Celestino Bertanha, 103 - Jardim Astro, Sorocaba - SP",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Vidra%C3%A7aria%20Astro%20Sorocaba",
+    "telefone": "(15) 99695-0922",
+    "email": "",
+    "whatsapp": "5515996950922",
+    "mensagemWhatsapp": "Olá! Vi o site e queria um orçamento.",
+    "horarios": [
+      {
+        "dias": "Atendimento",
+        "horas": "Consulte pelo WhatsApp"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    }
+  },
+  "hero": {
+    "titulo": "Orçamento rápido, serviço sob medida",
+    "texto": "Mande pelo WhatsApp as medidas ou uma foto do que você precisa e receba o orçamento da Vidraçaria Astro.",
+    "botao": "Pedir orçamento no WhatsApp",
+    "imagem": "",
+    "destaque": "telefone"
+  },
+  "servicos": [
+    {
+      "titulo": "Box para banheiro",
+      "texto": "Box de vidro temperado sob medida, com instalação."
+    },
+    {
+      "titulo": "Janelas e portas de vidro",
+      "texto": "Vidro temperado e esquadrias para casas e comércios."
+    },
+    {
+      "titulo": "Espelhos",
+      "texto": "Espelhos sob medida para banheiro, sala e academia."
+    },
+    {
+      "titulo": "Manutenção e troca de vidros",
+      "texto": "Troca de vidro quebrado e ajuste de portas e janelas."
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre",
+    "texto": [
+      "Prévia."
+    ],
+    "diferenciais": [
+      "Orçamento sem compromisso"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/exemplo-1.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-2.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-3.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Vidraçaria Astro",
+    "contato": ""
+  },
+  "creditos": "Prévia de site."
+}
