@@ -6,7 +6,7 @@ import Galeria from '../components/Galeria.astro';
 import Contato from '../components/Contato.astro';
 import Faq from '../components/Faq.astro';
 import Sobre from '../components/Sobre.astro';
-import { site, ehProfissional, waLink, paginasAtivas } from '../lib/site';
+import { site, ehProfissional, waLink, paginasAtivas, url } from '../lib/site';
 
 export function getStaticPaths() {
   // Presença: 1 página. Profissional: até 5 páginas. A página de privacidade só existe quando há formulário.
@@ -51,7 +51,7 @@ const meta: Record<string, { titulo: string; descricao: string }> = {
           </ul>
           <p>
             <a class="botao" href={waLink()} rel="noopener">{site.hero.botao}</a>
-            <a class="botao secundario" href="/servicos/">Ver todos os serviços</a>
+            <a class="botao secundario" href={url('/servicos/')}>Ver todos os serviços</a>
           </p>
         </div>
       </section>
