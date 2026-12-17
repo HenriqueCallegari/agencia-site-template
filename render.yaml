@@ -16,3 +16,8 @@ services:
     runtime: static
     buildCommand: npm ci && npm run usar -- urgencia-presenca && npm run build
     staticPublishPath: ./dist
+  - type: web
+    name: agencia-previas
+    runtime: static
+    buildCommand: npm ci && npm run previas
+    staticPublishPath: ./dist-previas

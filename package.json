@@ -8,7 +8,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "verificar": "node scripts/verificar.mjs",
-    "usar": "node scripts/usar-exemplo.mjs"
+    "usar": "node scripts/usar-exemplo.mjs",
+    "previas": "node scripts/build-previas.mjs"
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^5.3.1",
