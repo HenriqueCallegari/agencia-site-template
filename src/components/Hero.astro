@@ -1,5 +1,5 @@
 ---
-import { site, waLink, telLink, destaqueHero } from '../lib/site';
+import { site, waLink, telLink, destaqueHero, url } from '../lib/site';
 const { hero, negocio } = site;
 const servicosComPreco = site.servicos.filter((s) => (s as { preco?: string }).preco).slice(0, 5) as { titulo: string; preco: string }[];
 const destaque = destaqueHero === 'precos' && servicosComPreco.length === 0 ? 'horarios' : destaqueHero;

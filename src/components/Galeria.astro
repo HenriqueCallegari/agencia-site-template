@@ -1,5 +1,5 @@
 ---
-import { site } from '../lib/site';
+import { site, url } from '../lib/site';
 interface Props {
   titulo?: string;
   limite?: number;
@@ -15,7 +15,7 @@ const fotos = site.galeria.slice(0, limite);
       <div class="cabeca-secao"><Titulo>{titulo}</Titulo></div>
       <div class="galeria">
         {fotos.map((f, i) => (
-          <img src={f.src} alt={f.alt} width={f.largura} height={f.altura} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+          <img src={url(f.src)} alt={f.alt} width={f.largura} height={f.altura} loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
         ))}
       </div>
     </div>
