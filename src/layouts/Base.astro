@@ -4,7 +4,7 @@ import '@fontsource-variable/newsreader/wght';
 import '@fontsource/big-shoulders-display/latin-800';
 import '@fontsource/archivo-narrow/latin-700';
 import '../styles/global.css';
-import { site, waLink, menu, temPrivacidade, jsonLd } from '../lib/site';
+import { site, waLink, menu, temPrivacidade, jsonLd, url } from '../lib/site';
 
 interface Props {
   titulo: string;
@@ -14,7 +14,8 @@ interface Props {
 
 const { titulo, descricao = site.negocio.descricao, caminho = '/' } = Astro.props;
 const tituloCompleto = caminho === '/' ? `${site.negocio.nome} | ${site.negocio.cidade}` : `${titulo} | ${site.negocio.nome}`;
-const canonica = new URL(caminho, site.url).href;
+const raiz = site.url.endsWith('/') ? site.url : `${site.url}/`;
+const canonica = new URL(caminho.replace(/^\//, ''), raiz).href;
 const ano = new Date().getFullYear();
 ---
 <!doctype html>
@@ -26,7 +27,7 @@ const ano = new Date().getFullYear();
     <meta name="description" content={descricao} />
     {site.demo && <meta name="robots" content="noindex, nofollow" />}
     <link rel="canonical" href={canonica} />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={url('/favicon.svg')} type="image/svg+xml" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:title" content={tituloCompleto} />
@@ -35,11 +36,11 @@ const ano = new Date().getFullYear();
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd())} />
   </head>
   <body>
-    {site.demo && <div class="faixa-demo">Site de demonstração. Empresa e dados fictícios.</div>}
+    {site.demo && <div class="faixa-demo">{(site as { demoTexto?: string }).demoTexto || 'Site de demonstração. Empresa e dados fictícios.'}</div>}
     <a class="pular" href="#conteudo">Pular para o conteúdo</a>
     <header class="topo">
       <div class="container topo-linha">
-        <a class="marca" href="/" aria-label={`${site.negocio.nome}, página inicial`}>{site.negocio.nome}</a>
+        <a class="marca" href={url('/')} aria-label={`${site.negocio.nome}, página inicial`}>{site.negocio.nome}</a>
         <nav aria-label="Principal" class="menu-desktop">
           <ul>
             {menu.map((i) => <li><a href={i.href}>{i.rotulo}</a></li>)}
@@ -64,11 +65,11 @@ const ano = new Date().getFullYear();
         </p>
         <p>
           {site.negocio.telefone}<br />
-          <a href={`mailto:${site.negocio.email}`}>{site.negocio.email}</a>
+          {site.negocio.email && <a href={`mailto:${site.negocio.email}`}>{site.negocio.email}</a>}
         </p>
         <p class="pequeno">
           © {ano} {site.negocio.nome}.
-          {temPrivacidade && <> <a href="/privacidade/">Política de privacidade</a>.</>}
+          {temPrivacidade && <> <a href={url('/privacidade/')}>Política de privacidade</a>.</>}
           {site.creditos && <> {site.creditos}</>}
         </p>
       </div>
