@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lume | Estética facial</title>
+<meta name="description" content="Demonstração de site premium para clínica de estética, criada por Henrique Callegari.">
+<link rel="preload" href="../assets/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Fraunces";src:url("../assets/fraunces.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Figtree";src:url("../assets/figtree.woff2") format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --nevoa:#eef0ec; --nevoa-2:#e2e6e0; --tinta:#1c2b29; --petroleo:#234743; --argila:#b8735f; --argila-clara:#e9cfc4;
+  --suave:#5d6b68; --linha:#cfd6cf; --max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Figtree",system-ui,sans-serif;background:var(--nevoa);color:var(--tinta);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--argila);outline-offset:3px}
+.aviso{background:var(--petroleo);color:#cfe0dc;font-size:13px;text-align:center;padding:7px 16px}
+.wrap{width:min(100% - 40px,var(--max));margin-inline:auto}
+.serif{font-family:"Fraunces",Georgia,serif;font-optical-sizing:auto}
+
+.topo .wrap{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.marca{font-family:"Fraunces",serif;font-size:28px;font-weight:420;text-decoration:none;letter-spacing:-.01em}
+.topo nav{display:flex;gap:28px;font-size:15px;align-items:center}
+.topo nav a{text-decoration:none;color:var(--suave)}
+.topo nav a.cta{color:var(--tinta);border:1.5px solid var(--tinta);border-radius:999px;padding:9px 18px}
+
+.hero{position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:24px;min-height:min(82svh,760px)}
+.hero h1{font-family:"Fraunces",serif;font-weight:340;font-size:clamp(48px,6.6vw,92px);line-height:1.0;letter-spacing:-.025em;font-variation-settings:"SOFT" 100,"WONK" 0}
+.hero p{margin-top:26px;max-width:40ch;font-size:20px;color:var(--suave)}
+.acoes{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+.botao{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;transition:background .15s ease,color .15s ease}
+.botao.cheio{background:var(--petroleo);color:#f3f6f3}
+.botao.cheio:hover{background:var(--tinta)}
+.botao.texto{color:var(--petroleo);padding:0 6px;text-decoration:underline;text-underline-offset:5px}
+.palco{position:relative;aspect-ratio:1/1;width:100%;max-width:620px;justify-self:end}
+#perola{position:absolute;inset:0;width:100%;height:100%}
+.hero .selo{margin:0;font-size:15px;max-width:250px;position:absolute;left:4%;bottom:8%;background:rgba(255,255,255,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:18px;padding:14px 18px;font-size:15px;color:var(--suave);max-width:240px}
+.selo b{display:block;color:var(--tinta);font-weight:650}
+
+section{padding:110px 0}
+h2.titulo{font-family:"Fraunces",serif;font-weight:360;font-size:clamp(38px,4.8vw,62px);line-height:1.05;letter-spacing:-.02em}
+.lead{margin-top:16px;max-width:50ch;color:var(--suave)}
+
+.tratamentos{background:#f7f8f5}
+.lista{margin-top:56px;border-top:1px solid var(--tinta)}
+.item{display:grid;grid-template-columns:1.1fr 1.6fr auto;gap:32px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--linha)}
+.item h3{font-family:"Fraunces",serif;font-weight:420;font-size:28px;letter-spacing:-.01em}
+.item p{color:var(--suave);font-size:17px}
+.item .meta{text-align:right;font-size:15px;color:var(--suave);white-space:nowrap}
+.item .meta b{display:block;color:var(--tinta);font-size:19px;font-weight:650}
+
+.consulta .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:80px}
+.etapas{list-style:none;counter-reset:e;display:grid;gap:30px}
+.etapas li{counter-increment:e;display:grid;grid-template-columns:56px 1fr;gap:18px}
+.etapas li::before{content:counter(e);font-family:"Fraunces",serif;font-size:30px;width:56px;height:56px;border-radius:50%;background:var(--argila-clara);color:var(--tinta);display:grid;place-items:center}
+.etapas h3{font-size:20px;font-weight:650}
+.etapas p{color:var(--suave);margin-top:4px}
+
+.visita{background:var(--petroleo);color:#e9efec}
+.visita .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:72px;align-items:end}
+.visita .lead{color:#b9cbc6}
+.horas{border-top:1px solid rgba(233,239,236,.4)}
+.horas div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(233,239,236,.18);font-variant-numeric:tabular-nums}
+.visita .botao{margin-top:36px;background:#f3f6f3;color:var(--tinta)}
+.visita address{font-style:normal;margin-top:28px;color:#b9cbc6}
+footer{padding:32px 0;font-size:14px;color:var(--suave)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.whats{position:fixed;right:18px;bottom:18px;z-index:9;background:#1f9d55;color:#fff;border-radius:999px;padding:14px 20px;font-weight:650;font-size:15px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;min-height:auto;padding-bottom:20px}
+  .palco{max-width:440px;justify-self:center;order:-1;aspect-ratio:auto;height:min(92vw,440px)}
+  .hero .selo{left:50%;transform:translateX(-50%);bottom:-6px;max-width:none;width:max-content}
+  .hero .selo span{display:none}
+  .consulta .wrap,.visita .wrap{grid-template-columns:1fr;gap:44px}
+  .item{grid-template-columns:1fr;gap:6px}
+  .item .meta{text-align:left}
+  .topo nav a:not(.cta){display:none}
+  section{padding:80px 0}
+}
+</style>
+</head>
+<body>
+<div class="aviso">Demonstração de site premium criada por Henrique Callegari. Clínica fictícia.</div>
+<header class="topo"><div class="wrap">
+  <a class="marca" href="#">Lume</a>
+  <nav aria-label="Seções"><a href="#tratamentos">Tratamentos</a><a href="#consulta">Primeira consulta</a><a href="#visita">Contato</a>
+  <a class="cta" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lume." target="_blank" rel="noopener">Agendar</a></nav>
+</div></header>
+
+<main>
+<section class="hero" style="padding:0" aria-label="Apresentação">
+  <div class="wrap">
+    <div>
+      <h1>Pele cuidada com calma, por quem estuda a sua.</h1>
+      <p>Tratamentos faciais com avaliação individual, sem pacotes prontos e sem pressa na cadeira.</p>
+      <div class="acoes">
+        <a class="botao cheio" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lume." target="_blank" rel="noopener">Agendar avaliação</a>
+        <a class="botao texto" href="#tratamentos">Ver tratamentos</a>
+      </div>
+    </div>
+    <div class="palco">
+      <canvas id="perola" aria-hidden="true"></canvas>
+      <p class="selo"><b>Avaliação de 40 minutos</b><span>Análise da pele e plano escrito antes de qualquer procedimento.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="tratamentos" id="tratamentos">
+  <div class="wrap">
+    <h2 class="titulo">Tratamentos</h2>
+    <p class="lead">Cada protocolo começa pela avaliação. Os valores são de referência e podem mudar conforme o plano.</p>
+    <div class="lista">
+      <div class="item"><h3>Limpeza profunda</h3><p>Extração cuidadosa, esfoliação enzimática e máscara calmante.</p><span class="meta"><b>R$ 220</b>75 min</span></div>
+      <div class="item"><h3>Peeling de diamante</h3><p>Renova a textura e uniformiza o tom, sem tempo de recuperação.</p><span class="meta"><b>R$ 260</b>50 min</span></div>
+      <div class="item"><h3>Microagulhamento</h3><p>Estimula colágeno para marcas de acne e linhas finas.</p><span class="meta"><b>a partir de R$ 480</b>60 min</span></div>
+      <div class="item"><h3>Hidratação com ativos</h3><p>Ácido hialurônico e vitamina C para pele opaca ou desidratada.</p><span class="meta"><b>R$ 190</b>45 min</span></div>
+      <div class="item"><h3>Drenagem facial</h3><p>Massagem manual que reduz o inchaço e relaxa a musculatura.</p><span class="meta"><b>R$ 150</b>40 min</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="consulta" id="consulta">
+  <div class="wrap">
+    <div>
+      <h2 class="titulo">Como é a primeira consulta</h2>
+      <p class="lead">Você sai sabendo o que a sua pele precisa, mesmo que decida não fazer nenhum procedimento.</p>
+    </div>
+    <ol class="etapas">
+      <li><div><h3>Conversa</h3><p>Rotina, histórico, alergias e o que incomoda você hoje.</p></div></li>
+      <li><div><h3>Análise da pele</h3><p>Avaliação com lupa e luz própria para ver oleosidade, manchas e sensibilidade.</p></div></li>
+      <li><div><h3>Plano por escrito</h3><p>Tratamentos indicados, intervalo entre sessões e cuidados em casa.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="visita" id="visita">
+  <div class="wrap">
+    <div>
+      <h2 class="titulo">Agende pelo WhatsApp.</h2>
+      <p class="lead">Respondemos em até uma hora, no horário de atendimento.</p>
+      <a class="botao" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lume." target="_blank" rel="noopener">Falar com a recepção</a>
+      <address>Rua das Acácias, 48, sala 3 · Centro</address>
+    </div>
+    <div class="horas" role="table" aria-label="Horários">
+      <div role="row"><span>Segunda a sexta</span><span>9h às 19h</span></div>
+      <div role="row"><span>Sábado</span><span>9h às 14h</span></div>
+      <div role="row"><span>Domingo</span><span>Fechado</span></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>Lume · estética facial</span><span>Site de demonstração · Henrique Callegari</span></div></footer>
+<a class="whats" href="https://wa.me/?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20na%20Lume." target="_blank" rel="noopener">WhatsApp</a>
+
+<script type="importmap">{"imports":{"three":"../assets/three.module.min.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const canvas = document.getElementById('perola');
+const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); }
+catch (e) { canvas.remove(); throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 50);
+camera.position.z = 6.4;
+
+const ruido = `
+vec3 m289(vec3 x){return x-floor(x*(1.0/289.0))*289.0;} vec4 m289(vec4 x){return x-floor(x*(1.0/289.0))*289.0;}
+vec4 perm(vec4 x){return m289(((x*34.0)+1.0)*x);} vec4 tis(vec4 r){return 1.79284291400159-0.85373472095314*r;}
+float snoise(vec3 v){ const vec2 C=vec2(1.0/6.0,1.0/3.0); const vec4 D=vec4(0.0,0.5,1.0,2.0);
+ vec3 i=floor(v+dot(v,C.yyy)); vec3 x0=v-i+dot(i,C.xxx); vec3 g=step(x0.yzx,x0.xyz); vec3 l=1.0-g;
+ vec3 i1=min(g.xyz,l.zxy); vec3 i2=max(g.xyz,l.zxy); vec3 x1=x0-i1+C.xxx; vec3 x2=x0-i2+C.yyy; vec3 x3=x0-D.yyy;
+ i=m289(i); vec4 p=perm(perm(perm(i.z+vec4(0.0,i1.z,i2.z,1.0))+i.y+vec4(0.0,i1.y,i2.y,1.0))+i.x+vec4(0.0,i1.x,i2.x,1.0));
+ float n_=0.142857142857; vec3 ns=n_*D.wyz-D.xzx; vec4 j=p-49.0*floor(p*ns.z*ns.z); vec4 x_=floor(j*ns.z); vec4 y_=floor(j-7.0*x_);
+ vec4 x=x_*ns.x+ns.yyyy; vec4 y=y_*ns.x+ns.yyyy; vec4 h=1.0-abs(x)-abs(y); vec4 b0=vec4(x.xy,y.xy); vec4 b1=vec4(x.zw,y.zw);
+ vec4 s0=floor(b0)*2.0+1.0; vec4 s1=floor(b1)*2.0+1.0; vec4 sh=-step(h,vec4(0.0)); vec4 a0=b0.xzyw+s0.xzyw*sh.xxyy; vec4 a1=b1.xzyw+s1.xzyw*sh.zzww;
+ vec3 p0=vec3(a0.xy,h.x); vec3 p1=vec3(a0.zw,h.y); vec3 p2=vec3(a1.xy,h.z); vec3 p3=vec3(a1.zw,h.w);
+ vec4 norm=tis(vec4(dot(p0,p0),dot(p1,p1),dot(p2,p2),dot(p3,p3))); p0*=norm.x; p1*=norm.y; p2*=norm.z; p3*=norm.w;
+ vec4 m=max(0.6-vec4(dot(x0,x0),dot(x1,x1),dot(x2,x2),dot(x3,x3)),0.0); m=m*m;
+ return 42.0*dot(m*m,vec4(dot(p0,x0),dot(p1,x1),dot(p2,x2),dot(p3,x3))); }`;
+
+const mat = new THREE.ShaderMaterial({
+  uniforms: { uT: { value: 0 }, uMouse: { value: new THREE.Vector2() } },
+  vertexShader: ruido + `
+    uniform float uT; uniform vec2 uMouse;
+    varying vec3 vN; varying vec3 vV; varying float vD;
+    float desloca(vec3 p){ return snoise(p * 0.9 + vec3(uT * 0.18, uT * 0.12, 0.0)) * 0.14 + snoise(p * 2.1 - uT * 0.1) * 0.025; }
+    void main(){
+      vec3 p = position;
+      float d = desloca(normalize(p));
+      vec3 q = p + normal * d;
+      // normal aproximada por diferenças finitas
+      vec3 t = normalize(cross(normal, vec3(0.0,1.0,0.0) + 0.001)); vec3 b = normalize(cross(normal, t));
+      float e = 0.02;
+      vec3 qa = p + t*e; qa += normalize(qa) * desloca(normalize(qa));
+      vec3 qb = p + b*e; qb += normalize(qb) * desloca(normalize(qb));
+      vec3 n = normalize(cross(qa - q, qb - q));
+      vD = d;
+      vec4 mv = modelViewMatrix * vec4(q, 1.0);
+      vN = normalize(normalMatrix * n); vV = normalize(-mv.xyz);
+      gl_Position = projectionMatrix * mv;
+    }`,
+  fragmentShader: `
+    varying vec3 vN; varying vec3 vV; varying float vD; uniform float uT;
+    void main(){
+      vec3 n = normalize(vN);
+      if (dot(n, vV) < 0.0) n = -n;
+      float fres = pow(1.0 - max(dot(n, vV), 0.0), 2.2);
+      vec3 base = vec3(0.93, 0.92, 0.90);
+      // iridescência suave: muda o tom conforme o ângulo
+      vec3 iri = 0.5 + 0.5 * cos(6.2831 * (fres * 0.9 + vD * 1.6 + vec3(0.0, 0.33, 0.67)) + uT * 0.15);
+      iri = mix(vec3(0.91,0.80,0.76), vec3(0.72,0.84,0.82), iri.g) * 0.55 + iri * 0.25;
+      vec3 luz = normalize(vec3(-0.4, 0.7, 0.6));
+      float dif = max(dot(n, luz), 0.0);
+      float esp = pow(max(dot(reflect(-luz, n), vV), 0.0), 48.0);
+      vec3 cor = base * (0.74 + 0.30 * dif);
+      cor = mix(cor, iri, fres * 0.85);
+      cor += esp * 0.55 + fres * 0.08;
+      gl_FragColor = vec4(cor, 1.0);
+    }`
+});
+const perola = new THREE.Mesh(new THREE.IcosahedronGeometry(1.32, innerWidth < 700 ? 64 : 110), mat);
+scene.add(perola);
+
+function ajusta(){ const r = canvas.getBoundingClientRect(); renderer.setSize(r.width, r.height, false); camera.aspect = r.width / r.height; camera.updateProjectionMatrix(); }
+addEventListener('resize', ajusta); ajusta();
+const alvo = new THREE.Vector2();
+addEventListener('pointermove', e => { alvo.set(e.clientX / innerWidth - .5, e.clientY / innerHeight - .5); });
+let visivel = true;
+new IntersectionObserver(([e]) => { visivel = e.isIntersecting; }).observe(canvas);
+const relogio = new THREE.Clock();
+function quadro(){
+  const t = relogio.getElapsedTime();
+  mat.uniforms.uT.value = t;
+  perola.rotation.y += (alvo.x * .6 - perola.rotation.y) * .04 + .0015;
+  perola.rotation.x += (alvo.y * .4 - perola.rotation.x) * .04;
+  perola.position.y = Math.sin(t * .6) * .06;
+  renderer.render(scene, camera);
+}
+if (reduz) { mat.uniforms.uT.value = 12; renderer.render(scene, camera); }
+else renderer.setAnimationLoop(() => { if (visivel) quadro(); });
+</script>
+</body>
+</html>
