@@ -2,12 +2,19 @@
 import { site, waLink, telLink, destaqueHero, url } from '../lib/site';
 const { hero, negocio } = site;
 const servicosComPreco = site.servicos.filter((s) => (s as { preco?: string }).preco).slice(0, 5) as { titulo: string; preco: string }[];
+const av = (negocio as { avaliacao?: { nota: number; total: number } }).avaliacao;
 const destaque = destaqueHero === 'precos' && servicosComPreco.length === 0 ? 'horarios' : destaqueHero;
 ---
 <section class="hero">
   <div class="container hero-grade">
     <div>
       <p class="hero-local">{negocio.cidade}, {negocio.uf}</p>
+      {av && (
+        <p class="nota-google">
+          <span class="estrelas" aria-hidden="true">★★★★★</span>
+          <span><strong>{av.nota.toFixed(1).replace('.', ',')}</strong> no Google · {av.total} avaliações</span>
+        </p>
+      )}
       <h1>{hero.titulo}</h1>
       <p class="lead">{hero.texto}</p>
       <div class="acoes">

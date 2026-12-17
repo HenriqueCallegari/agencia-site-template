@@ -8,6 +8,7 @@ const { comFormulario = false, h1 = false } = Astro.props;
 const Titulo = h1 ? 'h1' : 'h2';
 const n = site.negocio;
 const acao = site.formulario.acao;
+const mapaEmbed = `https://www.google.com/maps?q=${encodeURIComponent(`${n.nome}, ${n.endereco}`)}&output=embed`;
 ---
 <section id="contato" class="secao contato">
   <div class="container contato-grade">
@@ -23,6 +24,7 @@ const acao = site.formulario.acao;
         <div><dt>Telefone</dt><dd>{n.telefone}</dd></div>
         {n.email && <div><dt>E-mail</dt><dd><a href={`mailto:${n.email}`}>{n.email}</a></dd></div>}
       </dl>
+      <iframe class="mapa-vivo" src={mapaEmbed} title={`Mapa: ${n.nome}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
     <div>
       <h2 class="h2-secundario">Horários</h2>

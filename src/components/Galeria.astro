@@ -7,7 +7,9 @@ interface Props {
 }
 const { titulo = 'O espaço', limite = 6, h1 = false } = Astro.props;
 const Titulo = h1 ? 'h1' : 'h2';
-const fotos = site.galeria.slice(0, limite);
+const ilustrativa = (src: string) => src.startsWith('/img/demo/') || src.startsWith('/img/exemplo');
+const ehPrevia = (site.url || '').includes('agencia-previas');
+const fotos = site.galeria.filter((f) => !(ehPrevia && ilustrativa(f.src))).slice(0, limite);
 ---
 {fotos.length > 0 && (
   <section id="galeria" class="secao">
