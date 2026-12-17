@@ -2,6 +2,12 @@ import data from '../data/site.json';
 
 export const site = data;
 
+/** Prefixa um caminho interno com a base do site (vazia no site normal, /nome/ nas prévias). */
+export function url(caminho: string): string {
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+  return caminho.startsWith('/') ? `${base}${caminho}` : caminho;
+}
+
 export const ehProfissional = site.plano === 'profissional';
 
 /** Link do WhatsApp com mensagem pronta. O número vem só com dígitos, com DDI (55) e DDD. */
@@ -34,11 +40,11 @@ export interface ItemMenu {
 /** Presença: uma página, com âncoras. Profissional: até 5 páginas. */
 export const menu: ItemMenu[] = ehProfissional
   ? [
-      { href: '/', rotulo: 'Início' },
-      { href: '/servicos/', rotulo: 'Serviços' },
-      { href: '/sobre/', rotulo: 'Sobre' },
-      { href: '/galeria/', rotulo: 'Galeria' },
-      { href: '/contato/', rotulo: 'Contato' },
+      { href: url('/'), rotulo: 'Início' },
+      { href: url('/servicos/'), rotulo: 'Serviços' },
+      { href: url('/sobre/'), rotulo: 'Sobre' },
+      { href: url('/galeria/'), rotulo: 'Galeria' },
+      { href: url('/contato/'), rotulo: 'Contato' },
     ]
   : [
       { href: '#servicos', rotulo: 'Serviços' },
