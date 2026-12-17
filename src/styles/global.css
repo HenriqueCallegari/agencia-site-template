@@ -804,3 +804,75 @@ form.contato-form textarea {
     margin-top: 0.4rem;
   }
 }
+
+/* Selo de avaliação do Google (só com dado real) */
+.nota-google {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: -0.4rem 0 1.4rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--hero-fg) 22%, transparent);
+  font-size: 0.95rem;
+  color: var(--hero-fg);
+}
+.nota-google .estrelas {
+  color: #f5b301;
+  letter-spacing: 0.08em;
+}
+[data-tema='urgencia'] .nota-google .estrelas {
+  color: #1a1a1a;
+}
+
+/* Mapa real no contato */
+.mapa-vivo {
+  display: block;
+  width: 100%;
+  height: 300px;
+  margin-top: 2rem;
+  border: 0;
+  border-radius: var(--radius-lg, 18px);
+  filter: saturate(0.85);
+}
+
+/* Barra fixa no celular: ligar e WhatsApp sempre à mão */
+.barra-celular {
+  display: none;
+}
+@media (max-width: 640px) {
+  .barra-celular {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 31;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 0.5rem;
+    padding: 0.6rem 0.75rem calc(0.6rem + env(safe-area-inset-bottom));
+    background: color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid var(--line);
+  }
+  .barra-celular a {
+    display: grid;
+    place-items: center;
+    min-height: 50px;
+    border-radius: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 1.5px solid var(--fg);
+    color: var(--fg);
+  }
+  .barra-celular a.whats {
+    background: var(--verde-whats);
+    border-color: var(--verde-whats);
+    color: #fff;
+  }
+  .whats-flutuante {
+    display: none;
+  }
+  body {
+    padding-bottom: 74px;
+  }
+}
