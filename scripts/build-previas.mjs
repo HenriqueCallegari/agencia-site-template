@@ -1,6 +1,6 @@
 // Gera uma prévia por arquivo em previas/*.json, cada uma numa subpasta: dist-previas/<nome>/
 // Uso: npm run previas  (no Render, é o comando de build do serviço agencia-previas)
-import { readdirSync, copyFileSync, mkdirSync, writeFileSync, rmSync, existsSync } from 'node:fs';
+import { readdirSync, copyFileSync, mkdirSync, writeFileSync, rmSync, existsSync, cpSync } from 'node:fs';
 import { execSync } from 'node:child_process';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -28,6 +28,10 @@ try {
   copyFileSync(backup, dados);
   if (existsSync(backup)) rmSync(backup);
 }
+
+// Demos premium (HTML estático com 3D): premium/<nome>/ → dist-previas/premium/<nome>/
+const premium = resolve(raiz, 'premium');
+if (existsSync(premium)) cpSync(premium, resolve(saida, 'premium'), { recursive: true });
 
 // Raiz sem lista de clientes: cada prévia só é acessível por quem recebe o link.
 writeFileSync(resolve(saida, 'index.html'), '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Prévias</title><p>Prévias de sites. Acesse pelo link que você recebeu.</p>');
