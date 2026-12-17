@@ -1,0 +1,90 @@
+{
+  "plano": "presenca",
+  "tema": "urgencia",
+  "demo": true,
+  "demoTexto": "Prévia criada por Henrique Callegari para Regis Chaveiro. Ainda não é o site oficial da empresa.",
+  "url": "https://agencia-previas.onrender.com/regis-chaveiro-jacarei/",
+  "negocio": {
+    "nome": "Regis Chaveiro",
+    "slogan": "Chaveiro em Jacareí",
+    "descricao": "Regis Chaveiro: chaveiro em Jacareí. Peça atendimento e orçamento pelo WhatsApp.",
+    "tipoSchema": "Locksmith",
+    "cidade": "Jacareí",
+    "uf": "SP",
+    "endereco": "Av. Ver. Afonso Rosa da Silva, 189, Jacareí - SP",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Regis%20Chaveiro%20Jacare%C3%AD",
+    "telefone": "(12) 99794-7872",
+    "email": "",
+    "whatsapp": "5512997947872",
+    "mensagemWhatsapp": "Olá! Vi o site e preciso de um chaveiro.",
+    "horarios": [
+      {
+        "dias": "Atendimento",
+        "horas": "Consulte pelo WhatsApp"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    }
+  },
+  "hero": {
+    "titulo": "Precisa de chaveiro em Jacareí? Chame agora",
+    "texto": "Mande uma mensagem com o endereço e o que aconteceu. Você recebe o orçamento antes do profissional sair.",
+    "botao": "Chamar no WhatsApp",
+    "imagem": "",
+    "destaque": "telefone"
+  },
+  "servicos": [
+    {
+      "titulo": "Abertura de portas",
+      "texto": "Residências e comércios, com cuidado para não danificar a fechadura."
+    },
+    {
+      "titulo": "Troca de fechaduras",
+      "texto": "Fechaduras novas e reforço de segurança, com o valor combinado antes do serviço."
+    },
+    {
+      "titulo": "Cópia de chaves",
+      "texto": "Chaves simples e tetra, feitas na hora."
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre",
+    "texto": [
+      "Prévia."
+    ],
+    "diferenciais": [
+      "Orçamento antes do atendimento"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/demo/urgencia-1.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/demo/urgencia-2.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/demo/urgencia-3.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Regis Chaveiro",
+    "contato": ""
+  },
+  "creditos": "Prévia de site."
+}

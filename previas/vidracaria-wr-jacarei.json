@@ -1,0 +1,94 @@
+{
+  "plano": "presenca",
+  "tema": "neutro",
+  "demo": true,
+  "demoTexto": "Prévia criada por Henrique Callegari para Vidraçaria WR. Ainda não é o site oficial da empresa.",
+  "url": "https://agencia-previas.onrender.com/vidracaria-wr-jacarei/",
+  "negocio": {
+    "nome": "Vidraçaria WR",
+    "slogan": "Vidraçaria em Jacareí",
+    "descricao": "Vidraçaria WR: vidraçaria em Jacareí. Peça seu orçamento pelo WhatsApp.",
+    "tipoSchema": "HomeAndConstructionBusiness",
+    "cidade": "Jacareí",
+    "uf": "SP",
+    "endereco": "R. Bartolomeu Fernandes Faria, 380, Jacareí - SP",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Vidra%C3%A7aria%20WR%20Jacare%C3%AD",
+    "telefone": "(12) 99216-5829",
+    "email": "",
+    "whatsapp": "5512992165829",
+    "mensagemWhatsapp": "Olá! Vi o site e queria um orçamento.",
+    "horarios": [
+      {
+        "dias": "Atendimento",
+        "horas": "Consulte pelo WhatsApp"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    }
+  },
+  "hero": {
+    "titulo": "Orçamento rápido, serviço sob medida",
+    "texto": "Mande pelo WhatsApp as medidas ou uma foto do que você precisa e receba o orçamento da Vidraçaria WR.",
+    "botao": "Pedir orçamento no WhatsApp",
+    "imagem": "",
+    "destaque": "telefone"
+  },
+  "servicos": [
+    {
+      "titulo": "Box para banheiro",
+      "texto": "Box de vidro temperado sob medida, com instalação."
+    },
+    {
+      "titulo": "Janelas e portas de vidro",
+      "texto": "Vidro temperado e esquadrias para casas e comércios."
+    },
+    {
+      "titulo": "Espelhos",
+      "texto": "Espelhos sob medida para banheiro, sala e academia."
+    },
+    {
+      "titulo": "Manutenção e troca de vidros",
+      "texto": "Troca de vidro quebrado e ajuste de portas e janelas."
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre",
+    "texto": [
+      "Prévia."
+    ],
+    "diferenciais": [
+      "Orçamento sem compromisso"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/exemplo-1.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-2.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-3.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Vidraçaria WR",
+    "contato": ""
+  },
+  "creditos": "Prévia de site."
+}

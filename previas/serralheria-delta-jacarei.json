@@ -1,0 +1,94 @@
+{
+  "plano": "presenca",
+  "tema": "neutro",
+  "demo": true,
+  "demoTexto": "Prévia criada por Henrique Callegari para Serralheria Delta. Ainda não é o site oficial da empresa.",
+  "url": "https://agencia-previas.onrender.com/serralheria-delta-jacarei/",
+  "negocio": {
+    "nome": "Serralheria Delta",
+    "slogan": "Serralheria em Jacareí",
+    "descricao": "Serralheria Delta: serralheria em Jacareí. Peça seu orçamento pelo WhatsApp.",
+    "tipoSchema": "HomeAndConstructionBusiness",
+    "cidade": "Jacareí",
+    "uf": "SP",
+    "endereco": "R. Carlos de Campos, 711, Jacareí - SP",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Serralheria%20Delta%20Jacare%C3%AD",
+    "telefone": "(12) 98250-1163",
+    "email": "",
+    "whatsapp": "5512982501163",
+    "mensagemWhatsapp": "Olá! Vi o site e queria um orçamento.",
+    "horarios": [
+      {
+        "dias": "Atendimento",
+        "horas": "Consulte pelo WhatsApp"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    }
+  },
+  "hero": {
+    "titulo": "Orçamento rápido, serviço sob medida",
+    "texto": "Mande pelo WhatsApp as medidas ou uma foto do que você precisa e receba o orçamento da Serralheria Delta.",
+    "botao": "Pedir orçamento no WhatsApp",
+    "imagem": "",
+    "destaque": "telefone"
+  },
+  "servicos": [
+    {
+      "titulo": "Portões automáticos",
+      "texto": "Portões sob medida e automação, com instalação."
+    },
+    {
+      "titulo": "Grades e guarda-corpos",
+      "texto": "Segurança para janelas, sacadas e escadas."
+    },
+    {
+      "titulo": "Estruturas metálicas",
+      "texto": "Coberturas, mezaninos e estruturas para comércio."
+    },
+    {
+      "titulo": "Manutenção e solda",
+      "texto": "Reparo de portões, grades e estruturas."
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre",
+    "texto": [
+      "Prévia."
+    ],
+    "diferenciais": [
+      "Orçamento sem compromisso"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/exemplo-1.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-2.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-3.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Serralheria Delta",
+    "contato": ""
+  },
+  "creditos": "Prévia de site."
+}
