@@ -1,0 +1,98 @@
+{
+  "plano": "presenca",
+  "tema": "neutro",
+  "demo": true,
+  "demoTexto": "Prévia criada por Henrique Callegari para Vidraçaria Castello. Ainda não é o site oficial da empresa.",
+  "url": "https://agencia-previas.onrender.com/vidracaria-castello-caraguatatuba/",
+  "negocio": {
+    "nome": "Vidraçaria Castello",
+    "slogan": "Vidraçaria em Caraguatatuba",
+    "descricao": "Vidraçaria Castello: vidraçaria em Caraguatatuba. Peça seu orçamento pelo WhatsApp.",
+    "tipoSchema": "HomeAndConstructionBusiness",
+    "cidade": "Caraguatatuba",
+    "uf": "SP",
+    "endereco": "R. Cambacica, 33 A - Jardim Gaivotas, Caraguatatuba - SP",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Vidra%C3%A7aria%20Castello%20Caraguatatuba",
+    "telefone": "(12) 98862-5862",
+    "email": "",
+    "whatsapp": "5512988625862",
+    "mensagemWhatsapp": "Olá! Vi o site e queria um orçamento.",
+    "horarios": [
+      {
+        "dias": "Atendimento",
+        "horas": "Consulte pelo WhatsApp"
+      }
+    ],
+    "redes": {
+      "instagram": ""
+    },
+    "avaliacao": {
+      "nota": 5.0,
+      "total": 181
+    }
+  },
+  "hero": {
+    "titulo": "Orçamento rápido, serviço sob medida",
+    "texto": "Mande pelo WhatsApp as medidas ou uma foto do que você precisa e receba o orçamento da Vidraçaria Castello.",
+    "botao": "Pedir orçamento no WhatsApp",
+    "imagem": "",
+    "destaque": "telefone"
+  },
+  "servicos": [
+    {
+      "titulo": "Box para banheiro",
+      "texto": "Box de vidro temperado sob medida, com instalação."
+    },
+    {
+      "titulo": "Janelas e portas de vidro",
+      "texto": "Vidro temperado e esquadrias para casas e comércios."
+    },
+    {
+      "titulo": "Espelhos",
+      "texto": "Espelhos sob medida para banheiro, sala e academia."
+    },
+    {
+      "titulo": "Manutenção e troca de vidros",
+      "texto": "Troca de vidro quebrado e ajuste de portas e janelas."
+    }
+  ],
+  "sobre": {
+    "titulo": "Sobre",
+    "texto": [
+      "Prévia."
+    ],
+    "diferenciais": [
+      "Orçamento sem compromisso"
+    ]
+  },
+  "galeria": [
+    {
+      "src": "/img/exemplo-1.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-2.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    },
+    {
+      "src": "/img/exemplo-3.svg",
+      "alt": "Imagem ilustrativa",
+      "largura": 800,
+      "altura": 600
+    }
+  ],
+  "faq": [],
+  "formulario": {
+    "acao": "",
+    "metodo": "POST"
+  },
+  "privacidade": {
+    "responsavel": "Vidraçaria Castello",
+    "contato": ""
+  },
+  "creditos": "Prévia de site."
+}
